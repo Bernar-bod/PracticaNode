@@ -2,14 +2,16 @@ import express from 'express'
 import { sequelize } from './db/conexion.js';
 import { Persona } from './model/PersonaModel.js';
 import { Producto } from './model/ProductoModel.js';
-
+import { Estudiante } from './model/Estudiantes.js';  
+import personaRouter from './router/PersonaRouter.js';
 
 const app = express()
 const port = 3000
+  
+app.use(express.json());
+app.use('/api', personaRouter);
 
-app.get('/', (req, res) => {
-  res.send('Hello World!')
-})
+
 
 const main= async () =>{
     try {

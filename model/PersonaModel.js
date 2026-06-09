@@ -3,7 +3,7 @@ import { DataTypes } from 'sequelize';
 import { sequelize } from '../db/conexion.js';
 
  export const Persona = sequelize.define(
-  'Persona',
+  'Personas',
   {
     id: {
         type:DataTypes.INTEGER,
